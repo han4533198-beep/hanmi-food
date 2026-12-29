@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>한미푸드 | 한미 주식회사</title>
+<meta name="description" content="숯불의 불향과 정직한 국물, 한미푸드(한미 주식회사). 꼬치구이·즉석조리 국물 밀키트 주문 및 납품 문의 1577-0328 / 010-8981-3198">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://han4533198-beep.github.io/hanmi-food/">
+<meta property="og:title" content="한미푸드">
+<meta property="og:description" content="숯불의 불향과 정직한 국물, 꼬치·밀키트 전문 한미 주식회사. 주문·문의 1577-0328 / 010-8981-3198">
+<meta property="og:image" content="https://han4533198-beep.github.io/hanmi-food/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="한미푸드">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="한미푸드">
+<meta name="twitter:description" content="숯불의 불향과 정직한 국물, 꼬치·밀키트 전문 한미 주식회사.">
+<meta name="twitter:image" content="https://han4533198-beep.github.io/hanmi-food/assets/og-cover.jpg">
+<style>
+/*
+  Three concepts considered for 한미 주식회사:
+  1. White butcher-paper catalog with red rubber stamps.
+  2. Stainless-steel commercial kitchen spec sheet.
+  3. Warm dark-charcoal & amber lantern pojangmacha counter (CHOSEN).
+  Why #3: Every one of 한미's 8 real menu posters is lit by warm amber lantern glow
+  over dark rustic wood and rising grill steam. Ground color: deep charcoal-wood
+  (#15110e), surface (#201a15), warm amber accent (#e69a3f), cream ink (#f7efe4).
+*/
+:root {
+  --bg: #15110e;
+  --surface: #201a15;
+  --surface-2: #2a221c;
+  --line: rgba(247, 239, 228, 0.12);
+  --text: #f7efe4;
+  --muted: #c2b3a1;
+  --amber: #e69a3f;
+  --amber-deep: #b86c1b;
+  --amber-soft: rgba(230, 154, 63, 0.16);
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+img { display: block; max-width: 100%; }
+
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(21, 17, 14, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  gap: 12px;
+}
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.brand-name {
+  font-family: "Hahmlet", serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.brand-sub {
+  font-size: 12px;
+  color: var(--muted);
+}
+.nav-links {
+  display: none;
+  gap: 22px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.nav-links a:hover { color: var(--amber); }
+.top-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: #1c130a;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  min-height: 36px;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 0 42px;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(60% 70% at 80% 25%, rgba(230, 154, 63, 0.22), transparent 65%),
+    radial-gradient(50% 60% at 15% 85%, rgba(184, 108, 27, 0.14), transparent 70%),
+    var(--bg);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+.hero-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--amber-soft);
+  color: #f3bd77;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  border: 1px solid rgba(230, 154, 63, 0.35);
+}
+.hero h1 {
+  font-family: "Hahmlet", serif;
+  font-size: clamp(32px, 6.2vw, 52px);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  margin: 0 0 14px;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--amber);
+}
+.hero p.lead {
+  margin: 0 0 24px;
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 480px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+.btn-primary:active, .btn-secondary:active { transform: scale(0.98); }
+.btn-primary {
+  background: var(--amber);
+  color: #1c130a;
+}
+.btn-secondary {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.hero-collage {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.hero-shot {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  aspect-ratio: 9 / 15;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+}
+.hero-shot:nth-child(2) { transform: translateY(-10px); }
+.hero-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Stats strip */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 20px 0 0;
+}
+.stat-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 12px;
+  text-align: center;
+}
+.stat-val {
+  font-family: "Hahmlet", serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--amber);
+}
+.stat-label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Sections */
+section { padding: 48px 0; }
+.section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 22px;
+}
+.section-head h2 {
+  font-family: "Hahmlet", serif;
+  font-size: clamp(24px, 4.2vw, 32px);
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+.section-head p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Filter Tabs */
+.filters {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 20px;
+  -webkit-overflow-scrolling: touch;
+}
+.filters::-webkit-scrollbar { display: none; }
+.filter-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.filter-btn.active {
+  background: var(--amber);
+  color: #1c130a;
+  border-color: var(--amber);
+}
+
+/* Menu Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.menu-card:active { transform: scale(0.985); }
+.menu-card:hover { border-color: rgba(230, 154, 63, 0.55); }
+.menu-thumb {
+  width: 100%;
+  aspect-ratio: 9 / 14;
+  background: #0f0c0a;
+  overflow: hidden;
+}
+.menu-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.menu-body {
+  padding: 12px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+.menu-cat {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--amber);
+}
+.menu-title {
+  font-family: "Hahmlet", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+.menu-desc {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+/* About / Company Info */
+.info-section {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.info-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.info-card h3 {
+  font-family: "Hahmlet", serif;
+  font-size: 18px;
+  margin: 0 0 12px;
+  color: var(--amber);
+}
+.info-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+.info-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(247, 239, 228, 0.08);
+}
+.info-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.info-row dt {
+  font-size: 12px;
+  color: var(--muted);
+}
+.info-row dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Footer */
+footer {
+  padding: 32px 0 calc(96px + env(safe-area-inset-bottom));
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+footer strong { color: var(--text); }
+
+/* Sticky Mobile Bar */
+.sticky-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(21, 17, 14, 0.94);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: center;
+}
+.sticky-bar .btn-primary {
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Detail Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(8, 6, 4, 0.84);
+  backdrop-filter: blur(6px);
+}
+.modal.open { display: flex; }
+.modal-panel {
+  width: 100%;
+  max-width: 460px;
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  position: relative;
+}
+.modal-close {
+  position: sticky;
+  top: 10px;
+  float: right;
+  margin: 10px 10px -48px 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(21, 17, 14, 0.85);
+  color: var(--text);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  z-index: 2;
+}
+.modal-img {
+  width: 100%;
+  display: block;
+  background: #0f0c0a;
+}
+.modal-content {
+  padding: 18px 20px 22px;
+}
+.modal-cat {
+  font-size: 12px;
+  color: var(--amber);
+  font-weight: 700;
+}
+.modal-title {
+  font-family: "Hahmlet", serif;
+  font-size: 24px;
+  margin: 4px 0 10px;
+}
+.modal-desc {
+  font-size: 14.5px;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+.modal-specs {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+.modal-actions {
+  display: grid;
+  gap: 8px;
+}
+
+@media (min-width: 760px) {
+  .nav-links { display: flex; }
+  .hero { padding: 64px 0 70px; }
+  .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 40px; }
+  .menu-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .sticky-bar { display: none; }
+  footer { padding-bottom: 48px; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">
+      <span class="brand-name">한미푸드</span>
+      <span class="brand-sub">한미 주식회사</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#menu">대표 메뉴</a>
+      <a href="#about">회사 소개</a>
+      <a href="#contact">주문·문의</a>
+    </nav>
+    <a class="top-call" href="tel:01089813198">전화 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge">식품제조전문기업 · Hanmi · 간이역 · 봉구상회</span>
+          <h1>숯불의 불향과<br><em>정직한 국물</em>,<br>한미 한 상</h1>
+          <p class="lead">인천 검단 사무실과 광주 광산구 식품제조공장에서 선보이는 꼬치구이와 즉석조리 국물 밀키트. 대표 한봉철이 가정용·업소용 주문과 납품 상담을 직접 챙깁니다.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="tel:01089813198">📞 010-8981-3198 문의</a>
+            <a class="btn-secondary" href="#menu">메뉴 8종 보기</a>
+          </div>
+          <div class="stats">
+            <div class="stat-box">
+              <div class="stat-val">8종</div>
+              <div class="stat-label">대표 메뉴 라인업</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">밀키트·꼬치</div>
+              <div class="stat-label">간편 조리 구성</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">직통 상담</div>
+              <div class="stat-label">가정·업소 주문</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-collage" aria-hidden="true">
+          <div class="hero-shot"><img src="assets/modeum.jpg" alt="한미 모듬꼬치"></div>
+          <div class="hero-shot"><img src="assets/kimchimari.jpg" alt="한미 김치말이우동"></div>
+          <div class="hero-shot"><img src="assets/yeomtong.jpg" alt="한미염통꼬치"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>대표 메뉴 8종</h2>
+        <p>카드를 누르시면 큰 사진과 상세 구성을 확인하실 수 있습니다.</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="메뉴 분류">
+        <button class="filter-btn active" data-filter="all" type="button">전체 (8)</button>
+        <button class="filter-btn" data-filter="kkochi" type="button">꼬치·직화 (2)</button>
+        <button class="filter-btn" data-filter="soup" type="button">국물·면 (5)</button>
+        <button class="filter-btn" data-filter="bunsik" type="button">분식 (1)</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <section id="about" class="info-section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>한미 주식회사 안내</h2>
+        <p>식품제조전문기업 Hanmi와 함께 운영하는 브랜드와 사업장 정보입니다.</p>
+      </div>
+
+      <div class="stats" style="padding: 0 0 22px;">
+        <div class="stat-box">
+          <div class="stat-val">Hanmi</div>
+          <div class="stat-label">식품제조전문기업</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">간이역</div>
+          <div class="stat-label">정통꼬치구이주점</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">봉구상회</div>
+          <div class="stat-label">안주·유통 브랜드</div>
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>기업 및 사업장 정보</h3>
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>상호</dt>
+              <dd>한미 주식회사 (Hanmi)</dd>
+            </div>
+            <div class="info-row">
+              <dt>대표</dt>
+              <dd>한봉철 (Han Bong Cheol)</dd>
+            </div>
+            <div class="info-row">
+              <dt>사무실</dt>
+              <dd>인천광역시 검단구 원당대로 861, 원당프라자 404호</dd>
+            </div>
+            <div class="info-row">
+              <dt>식품제조공장</dt>
+              <dd>전남광주통합특별시 광산구 원도산길 108-3</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="info-card" id="contact">
+          <h3>주문 및 상담</h3>
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>대표 번호</dt>
+              <dd><a href="tel:15770328" style="color: var(--amber);">1577-0328</a></dd>
+            </div>
+            <div class="info-row">
+              <dt>직통 주문·문의</dt>
+              <dd><a href="tel:01089813198" style="color: var(--amber);">010-8981-3198</a></dd>
+            </div>
+            <div class="info-row">
+              <dt>이메일</dt>
+              <dd style="color: var(--amber); user-select: all;">hbc8979@naver.com</dd>
+            </div>
+            <div class="info-row">
+              <dt>운영 브랜드</dt>
+              <dd>Hanmi (식품제조전문기업) · 간이역 (정통꼬치구이주점) · 봉구상회</dd>
+            </div>
+            <div class="info-row">
+              <dt>상담 내용</dt>
+              <dd>소량 주문 · 대량 납품 · 가맹 및 메뉴 상담</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>한미 주식회사</strong> · 대표 한봉철 · Hanmi · 간이역 · 봉구상회</p>
+    <p>사무실: 인천광역시 검단구 원당대로 861, 원당프라자 404호</p>
+    <p>식품제조공장: 전남광주통합특별시 광산구 원도산길 108-3</p>
+    <p>대표 <a href="tel:15770328" style="color: var(--amber);">1577-0328</a> · 직통 <a href="tel:01089813198" style="color: var(--amber);">010-8981-3198</a> · <span style="color: var(--amber); user-select: all;">hbc8979@naver.com</span></p>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn-primary" href="tel:01089813198">📞 전화로 주문·문의 (010-8981-3198)</a>
+</div>
+
+<div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="닫기">×</button>
+    <img class="modal-img" id="modalImg" src="" alt="">
+    <div class="modal-content">
+      <div class="modal-cat" id="modalCat"></div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-specs" id="modalSpecs"></div>
+      <div class="modal-actions">
+        <a class="btn-primary" href="tel:01089813198">📞 이 메뉴 전화 문의 (010-8981-3198)</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const MENUS = [
+  {
+    id: "modeum",
+    cat: "kkochi",
+    catLabel: "꼬치·직화",
+    title: "한미 모듬꼬치",
+    img: "assets/modeum.jpg",
+    shortDesc: "480g · 삼겹말이 · 파·마늘 · 데리야끼 소스",
+    desc: "삼겹 떡말이, 게맛살말이, 비엔나소세지말이, 대파, 마늘, 염통/껍질 구성을 한 팩에 푸짐하게 담았습니다. 캠핑·홈술 안주로 잘 어울립니다.",
+    specs: "내용량: 480g (포장육) · 오뚜기 데리야끼 소스 30g 동봉 · 냉동보관(-18℃ 이하)"
+  },
+  {
+    id: "yeomtong",
+    cat: "kkochi",
+    catLabel: "꼬치·직화",
+    title: "한미염통꼬치",
+    img: "assets/yeomtong.jpg",
+    shortDesc: "숯불 직화 · 쫄깃한 불향 가득",
+    desc: "한입마다 쫄깃한 식감과 불향이 살아 있는 한미 대표 시그니처 염통꼬치입니다.",
+    specs: "유형: 꼬치류 · 조리 후 간편 섭취"
+  },
+  {
+    id: "kimchimari",
+    cat: "soup",
+    catLabel: "국물·면",
+    title: "한미 김치말이우동",
+    img: "assets/kimchimari.jpg",
+    shortDesc: "450g · 사누끼 우동면 · 볶음김치 · 어묵꼬치 3개",
+    desc: "칼칼한 볶음김치와 쫄깃한 사누끼 냉동우동면, 튀김어묵꼬치 3개를 한 팩에 구성한 즉석조리 밀키트입니다.",
+    specs: "총 내용량: 450g (우동면 230g · 볶음김치 100g · 어묵 90g · 소스 30g)"
+  },
+  {
+    id: "kimchi-udon",
+    cat: "soup",
+    catLabel: "국물·면",
+    title: "한미김치우동",
+    img: "assets/kimchi-udon.jpg",
+    shortDesc: "얼큰한 김치 국물 · 쫄깃한 어묵꼬치",
+    desc: "따뜻한 포장마차 감성의 얼큰한 김치 국물과 탱글한 우동, 어묵꼬치가 어우러집니다.",
+    specs: "유형: 즉석조리 국물 밀키트"
+  },
+  {
+    id: "baekhap",
+    cat: "soup",
+    catLabel: "국물·면",
+    title: "한미백합조개어묵탕",
+    img: "assets/baekhap.jpg",
+    shortDesc: "시원한 백합 육수 · 푸짐한 어묵",
+    desc: "깔끔하고 시원한 백합조개 국물에 넉넉한 어묵을 담아 안주와 식사 모두 좋습니다.",
+    specs: "유형: 즉석조리 탕 밀키트"
+  },
+  {
+    id: "tonkatsu-nabe",
+    cat: "soup",
+    catLabel: "국물·면",
+    title: "한미김치돈까스나베",
+    img: "assets/tonkatsu-nabe.jpg",
+    shortDesc: "진한 김치 국물 · 든든한 돈까스 한 냄비",
+    desc: "얼큰한 김치 베이스 국물과 바삭한 돈까스가 어우러진 든든한 한 끼 나베입니다.",
+    specs: "유형: 즉석조리 나베 밀키트"
+  },
+  {
+    id: "nagasaki",
+    cat: "soup",
+    catLabel: "국물·면",
+    title: "한미나가사키백짬뽕",
+    img: "assets/nagasaki.jpg",
+    shortDesc: "진하고 담백한 백국물 · 해물 듬뿍",
+    desc: "맵지 않고 깊고 진한 백국물 스타일로 누구나 부담 없이 즐기는 짬뽕입니다.",
+    specs: "유형: 즉석조리 면 밀키트"
+  },
+  {
+    id: "tteokbokki",
+    cat: "bunsik",
+    catLabel: "분식",
+    title: "한미옛날국물떡볶이",
+    img: "assets/tteokbokki.jpg",
+    shortDesc: "매콤달콤 · 추억의 국물 떡볶이",
+    desc: "학교 앞 분식집이 떠오르는 매콤달콤한 국물 떡볶이로 남녀노소 편하게 즐깁니다.",
+    specs: "유형: 즉석조리 분식 밀키트"
+  }
+];
+
+const grid = document.getElementById("menuGrid");
+const modal = document.getElementById("detailModal");
+const modalImg = document.getElementById("modalImg");
+const modalCat = document.getElementById("modalCat");
+const modalTitle = document.getElementById("modalTitle");
+const modalDesc = document.getElementById("modalDesc");
+const modalSpecs = document.getElementById("modalSpecs");
+
+function renderMenus(filter) {
+  const list = filter === "all" ? MENUS : MENUS.filter(m => m.cat === filter);
+  grid.innerHTML = "";
+  list.forEach(item => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "menu-card";
+    btn.innerHTML = `
+      <div class="menu-thumb"><img src="${item.img}" alt="${item.title}"></div>
+      <div class="menu-body">
+        <span class="menu-cat">${item.catLabel}</span>
+        <span class="menu-title">${item.title}</span>
+        <span class="menu-desc">${item.shortDesc}</span>
+      </div>
+    `;
+    btn.addEventListener("click", () => openModal(item));
+    grid.appendChild(btn);
+  });
+}
+
+function openModal(item) {
+  modalImg.src = item.img;
+  modalImg.alt = item.title;
+  modalCat.textContent = item.catLabel;
+  modalTitle.textContent = item.title;
+  modalDesc.textContent = item.desc;
+  modalSpecs.textContent = item.specs;
+  modal.classList.add("open");
+}
+
+function closeModal() {
+  modal.classList.remove("open");
+}
+
+document.getElementById("modalClose").addEventListener("click", closeModal);
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) closeModal();
+});
+
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderMenus(btn.dataset.filter);
+  });
+});
+
+renderMenus("all");
+</script>
+</body>
+</html>
